@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sceneId": "rts2",
+  "seed": 50,
+  "data": {
+    "description": "RTS chamber rooms. Same generateChamberDungeon as boardgame-003, scaled for units."
+  }
+}

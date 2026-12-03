@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "frames": [
+    {
+      "atlasKey": "fire_loop",
+      "frameW": 32,
+      "frameH": 32,
+      "frameCount": 6,
+      "row": 0,
+      "col": 0,
+      "paddingPx": 0,
+      "fpsDefault": 10
+    },
+    {
+      "atlasKey": "dmg_burst",
+      "frameW": 32,
+      "frameH": 32,
+      "frameCount": 5,
+      "row": 0,
+      "col": 0,
+      "paddingPx": 0,
+      "fpsDefault": 12
+    },
+    {
+      "atlasKey": "heal_burst",
+      "frameW": 32,
+      "frameH": 32,
+      "frameCount": 5,
+      "row": 0,
+      "col": 0,
+      "paddingPx": 0,
+      "fpsDefault": 12
+    },
+    {
+      "atlasKey": "cast_impact",
+      "frameW": 32,
+      "frameH": 32,
+      "frameCount": 5,
+      "row": 0,
+      "col": 0,
+      "paddingPx": 0,
+      "fpsDefault": 12
+    }
+  ]
+}

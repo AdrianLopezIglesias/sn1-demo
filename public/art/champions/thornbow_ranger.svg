@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Thornbow Ranger">
+  <rect width="128" height="128" fill="#0f1f12"/>
+  <polygon points="64,12 116,64 64,116 12,64" fill="#3d8b4a"/>
+  <polygon points="64,28 100,64 64,100 28,64" fill="#6bcf7a" opacity="0.4"/>
+  <text x="64" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#0a1a0c">TR</text>
+</svg>

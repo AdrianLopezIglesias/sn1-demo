@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sceneId": "rts",
+  "seed": 50,
+  "data": {
+    "description": "RTS default state placeholder."
+  }
+}

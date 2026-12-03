@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sceneId": "test-fx",
+  "seed": 50,
+  "data": {
+    "description": "Fire FX lab. 10 variants x size/speed subvariants. Recolor with sn1.fireColors."
+  }
+}

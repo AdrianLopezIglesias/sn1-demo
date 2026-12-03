@@ -1,0 +1,17 @@
+html,
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: #12100e;
+    overflow: hidden;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+#game_canvas {
+    cursor: none;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #161410;
+}

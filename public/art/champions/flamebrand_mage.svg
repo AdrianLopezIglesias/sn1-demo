@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Flamebrand Mage">
+  <rect width="128" height="128" fill="#2a1008"/>
+  <polygon points="64,16 112,108 16,108" fill="#e85a20"/>
+  <polygon points="64,36 96,100 32,100" fill="#ffb347" opacity="0.45"/>
+  <text x="64" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#2a1008">FM</text>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sceneId": "blank",
+  "seed": 50,
+  "data": {
+    "description": "Blank lab default state. Expand with gem layouts, flags, etc."
+  }
+}

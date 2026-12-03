@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sceneId": "boardgame-003",
+  "data": {
+    "description": "Sparse touching rectangles. No corridors. Max 25 boxes.",
+    "roomCount": 25
+  }
+}

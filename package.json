@@ -1,0 +1,33 @@
+{
+    "name": "sn1",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "bash -c 'ulimit -n 65536 2>/dev/null || true; exec vite'",
+        "play": "bash scripts/play_without_gpu.sh",
+        "build": "tsc && vite build",
+        "preview": "vite preview",
+        "test:rts2": "tsx --import ./src/tests/register_node_window.ts --test src/tests/rts2/*_test.ts",
+        "test:market": "tsx --test src/tests/market/*_test.ts",
+        "test:sim": "tsx --import ./src/tests/register_node_window.ts --import ./src/tests/register_asset_stubs.ts --test src/tests/sim/*_test.ts",
+        "sim:ticks": "tsx --import ./src/tests/register_node_window.ts --import ./src/tests/register_asset_stubs.ts scripts/run_sim_ticks.ts",
+        "sim:save": "tsx --import ./src/tests/register_node_window.ts --import ./src/tests/register_asset_stubs.ts scripts/run_save.ts",
+        "lunar:layer1": "tsx scripts/lunar/layer1-definitions.ts",
+        "lunar:layer2": "tsx scripts/lunar/layer2-plates.ts",
+        "lunar:layer3": "tsx scripts/lunar/layer3-files.ts",
+        "format": "prettier --write .",
+        "share:table": "tsx scripts/share_table.ts"
+    },
+    "devDependencies": {
+        "prettier": "^3.6.2",
+        "ts-morph": "^27.0.2",
+        "tsx": "^4.21.0",
+        "typescript": "^7.0.2",
+        "vite": "^8.0.12"
+    },
+    "dependencies": {
+        "bootstrap-icons": "^1.13.1",
+        "remeda": "^2.39.0"
+    }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Tidebinder Shaman">
+  <rect width="128" height="128" fill="#061820"/>
+  <ellipse cx="64" cy="64" rx="52" ry="40" fill="#1a8a9a"/>
+  <path d="M20 64 Q42 40 64 64 T108 64" fill="none" stroke="#7ee8f0" stroke-width="6"/>
+  <text x="64" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#042028">TS</text>
+</svg>

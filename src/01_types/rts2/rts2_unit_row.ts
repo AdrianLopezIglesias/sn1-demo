@@ -1,0 +1,32 @@
+import type { board_game_mana_color_type } from "../boardgame/board_game_combat_types";
+import type { identity_id_type, role_kind_type } from "./rts2_duty";
+import type { rts2_skill_id_type } from "./rts2_skill";
+import type { rts2_modifier_instance_type } from "./rts2_modifier";
+import type { desire_knob_type } from "./desire_knob";
+
+export type rts2_unit_row_type = {
+    unit_id: number;
+    type: string;
+    goal: string;
+    mana_colors: board_game_mana_color_type[];
+    carry_held: number;
+    carry_max: number;
+    hp_current: number;
+    hp_max: number;
+    consume_label: string;
+    preferred_mana: board_game_mana_color_type | null;
+    identity: identity_id_type;
+    job_kind: role_kind_type | null;
+    job_label: string;
+    assigned_base_id: number | null;
+    assigned_base_name: string;
+    follow_unit_id: number | null;
+    follow_name: string;
+    skill_ids: rts2_skill_id_type[];
+    modifiers: rts2_modifier_instance_type[];
+    director_desire_strictness_digits: string;
+    desire_knobs: desire_knob_type[];
+    generosity: number;
+    born_tick: number;
+    dead: boolean;
+};

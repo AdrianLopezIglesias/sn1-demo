@@ -1,0 +1,11 @@
+Champion portraits, magenta keyed.
+- champ_rune: P1 C1 RUNE
+- champ_ivy: P1 C2 IVY
+- champ_nyx: P1 C3 NYX
+- champ_ash: P2 C1 ASH
+- champ_fen: P2 C2 FEN
+- champ_sol: P2 C3 SOL
+- champ_wall: Map0002 P1 WALL, transparent background
+- champ_onn: Map0002 P2 ONN, transparent background
+- champ_voidspark: ONN summon, transparent background
+- champ_ean: Map0003 P1 EAN, black background

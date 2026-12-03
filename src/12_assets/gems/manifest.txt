@@ -1,0 +1,10 @@
+GEM ASSETS (edge flood-fill only; preserves inner gem pixels)
+
+- gem_green_emerald.png size=128x128 opaque_px=5737
+- gem_blue_diamond.png size=128x128 opaque_px=6526
+- gem_yellow_round.png size=128x128 opaque_px=11877
+- gem_red_hex.png size=128x128 opaque_px=10382
+- gem_white_diamond.png size=128x128 opaque_px=7741
+- gem_orange_triangle.png size=128x128 opaque_px=3598
+- gem_cyan_teardrop.png size=128x128 opaque_px=4335
+- gem_purple_hex.png size=128x128 opaque_px=10168

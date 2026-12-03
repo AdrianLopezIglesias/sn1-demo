@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "sceneId": "boardgame-001",
+  "seed": 50,
+  "data": {
+    "description": "Small box section plus large Voronoi board. Drag yellow piece between regions.",
+    "boxSections": 1,
+    "voronoiSites": 62
+  }
+}

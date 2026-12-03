@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ironbark Druid">
+  <rect width="128" height="128" fill="#1a1208"/>
+  <rect x="28" y="24" width="72" height="80" rx="28" fill="#5a3a1a"/>
+  <circle cx="64" cy="48" r="22" fill="#3d7a2e" opacity="0.7"/>
+  <text x="64" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#1a1208">ID</text>
+</svg>

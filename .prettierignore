@@ -1,0 +1,7 @@
+dist
+node_modules
+assets
+public
+package-lock.json
+.opencode
+*.zip

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Lightward Priest">
+  <rect width="128" height="128" fill="#2a2410"/>
+  <circle cx="64" cy="64" r="48" fill="#e8c547"/>
+  <circle cx="64" cy="64" r="36" fill="#fff8d0" opacity="0.35"/>
+  <text x="64" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#3a2e08">LP</text>
+</svg>

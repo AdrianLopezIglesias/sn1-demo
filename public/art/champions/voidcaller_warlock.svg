@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Voidcaller Warlock">
+  <rect width="128" height="128" fill="#100818"/>
+  <polygon points="64,12 74,48 112,48 82,70 92,108 64,86 36,108 46,70 16,48 54,48" fill="#8b1e6b"/>
+  <circle cx="64" cy="64" r="18" fill="#e060c0" opacity="0.35"/>
+  <text x="64" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#f0d0e8">VW</text>
+</svg>

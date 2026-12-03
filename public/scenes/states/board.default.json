@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sceneId": "board",
+  "seed": 50,
+  "data": {
+    "description": "Board default state placeholder."
+  }
+}

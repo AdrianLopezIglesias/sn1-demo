@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Shadowveil Rogue">
+  <rect width="128" height="128" fill="#12081a"/>
+  <polygon points="64,14 104,38 104,90 64,114 24,90 24,38" fill="#6b3fa0"/>
+  <polygon points="64,28 92,44 92,84 64,100 36,84 36,44" fill="#b48cff" opacity="0.35"/>
+  <text x="64" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#1a0a24">SR</text>
+</svg>

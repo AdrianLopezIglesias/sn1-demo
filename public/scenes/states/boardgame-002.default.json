@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "sceneId": "boardgame-002",
+  "seed": 50,
+  "data": {
+    "description": "Center letter grid, two players, three champions each, mana from matched colors.",
+    "rows": 11,
+    "cols": 11,
+    "minMatchable": 15
+  }
+}

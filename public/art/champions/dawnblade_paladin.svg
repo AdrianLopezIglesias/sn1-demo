@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Dawnblade Paladin">
+  <rect width="128" height="128" fill="#1a1820"/>
+  <path d="M64 14 L104 34 L104 74 Q104 100 64 116 Q24 100 24 74 L24 34 Z" fill="#d4a84b"/>
+  <path d="M64 28 L92 42 L92 72 Q92 92 64 104 Q36 92 36 72 L36 42 Z" fill="#fff4d0" opacity="0.45"/>
+  <text x="64" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#2a2010">DP</text>
+</svg>
