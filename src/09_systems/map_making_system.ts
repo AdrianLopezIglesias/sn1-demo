@@ -74,7 +74,7 @@ export class map_making_system_definition implements system_type {
             ensure_rts2_sockets(manager);
         }
 
-        if ((this.game_mode === "rts" || this.game_mode === "rts2") && manager.query(["isovist"]).length === 0) {
+        if (this.game_mode === "rts" && manager.query(["isovist"]).length === 0) {
             const isovist_gen = new isovist_generator_definition();
             isovist_gen.generate(manager);
             pipe(manager.spawn(), with_isovist(isovist_gen));

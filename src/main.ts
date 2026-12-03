@@ -213,6 +213,7 @@ function loop(current_time: number) {
     if (drawing_is_due) {
         const draw_started_at = performance.now();
         runtime.engine.render();
+        document.getElementById("loading")?.remove();
         load_meter.draw_ms += performance.now() - draw_started_at;
         load_meter.draws += 1;
         last_draw_time = current_time;
