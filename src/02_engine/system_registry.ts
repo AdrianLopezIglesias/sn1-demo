@@ -94,6 +94,7 @@ import { draw_rts2_season_cards_system_definition } from "../10_draw/draw_rts2_s
 import { rts2_craft_system } from "../09_systems/rts2_craft_system";
 import { create_rts2_recipe_scroll_system } from "../09_systems/rts2_recipe_scroll_system";
 import { rts2_firm_shop_system } from "../09_systems/rts2_firm_shop_system";
+import { create_rts2_start_selection_system } from "../09_systems/rts2_start_selection_system";
 import { draw_mana_pip_system_definition } from "../10_draw/draw_mana_pip_system";
 import { draw_rts2_mana_generator_system_definition } from "../10_draw/draw_rts2_mana_generator_system";
 import { draw_rts2_crafter_system_definition } from "../10_draw/draw_rts2_crafter_system";
@@ -217,6 +218,7 @@ export const system_registry: Record<system_group_id_type, system_entry_type[]> 
     rts2: [
         { create: () => rts2_season_system, interval: 30, priority: 59, pausable: false },
         { create: () => rts2_firm_shop_system, interval: 1, priority: 60 },
+        { create: () => create_rts2_start_selection_system(), interval: 1, priority: 61, pausable: false },
         // Generators, pickup, crafting and share listening run every 5 ticks to spare the processor;
         // workers spend most of their time walking, so nobody waits on them.
         { create: () => rts_mana_spawn_system, interval: 5, priority: 61 },

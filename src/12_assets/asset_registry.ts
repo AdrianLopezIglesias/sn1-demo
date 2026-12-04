@@ -100,9 +100,11 @@ export function load_asset(id: string): Promise<void> {
     return load_one(entry);
 }
 
-/** Register catalog entries and load all of them. */
-export async function load_asset_catalog(catalog: Record<string, string>): Promise<void> {
+/** Register catalog entries and load all of them. on_progress hears how many have finished (loaded or failed) out of the total. */
+export async function load_asset_catalog(catalog: Record<string, string>, on_progress?: (done: number, total: number) => void): Promise<void> {
     register_asset_catalog(catalog);
     const ids = Object.keys(catalog);
-    await Promise.all(ids.map((id) => load_asset(id)));
+    let done = 0;
+    const count = () => on_progress?.(++done, ids.length);
+    await Promise.all(ids.map((id) => load_asset(id).finally(count)));
 }

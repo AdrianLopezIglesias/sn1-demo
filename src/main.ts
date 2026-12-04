@@ -225,13 +225,19 @@ function loop(current_time: number) {
 }
 
 async function start() {
+    const loading_text = document.getElementById("loading_text");
+    const show_loading = (label: string, percent: number) => {
+        if (loading_text) loading_text.textContent = `${label} ${percent}%`;
+    };
+    // The art is the first 90% of the wait; building the map is the rest, in one go on the first tick.
     try {
-        await load_asset_catalog(asset_catalog);
+        await load_asset_catalog(asset_catalog, (done, total) => show_loading("Loading art…", Math.floor((done / total) * 90)));
         create_demo_pulse_sheet();
     } catch (err) {
         console.error("Asset preload failed", err);
         create_demo_pulse_sheet();
     }
+    show_loading("Building the colony…", 90);
 
     size_canvas_to_window();
     await scene_manager.change_scene(initial_scene);
